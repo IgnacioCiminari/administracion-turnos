@@ -1,0 +1,21 @@
+{
+  "name": "recuperatorio-3k2-jue25",
+  "version": "1.0.0",
+  "description": "Recuperatorio 3K2 Jueves 25 de Julio",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "philip",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7",
+    "cors": "^2.8.5",
+    "sql-formatter": "^15.6.1"
+  }
+}

@@ -1,0 +1,96 @@
+/* Reset básico para evitar márgenes no deseados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estructura principal - Evita scroll horizontal */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden; /* Bloquea scroll horizontal */
+    width: 100vw; /* Ocupa exactamente el ancho del viewport */
+    max-width: 100%; /* Garantiza que no exceda el ancho visible */
+}
+
+/* Contenedor general para limitar ancho */
+.container {
+    width: 100%;
+    max-width: 1200px; /* Ancho máximo deseado */
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header - Manteniendo tu estilo pero controlado */
+header {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 250px;
+    position: relative;
+    width: 100%;
+}
+
+/* Nav - Versión controlada */
+header nav {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 15px;
+}
+
+/* Píldoras de navegación (estilo original) */
+header .nav-pills .nav-link {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: inline-block; /* Evita comportamientos extraños */
+}
+
+header .nav-pills .nav-link.active {
+    background-color: white;
+    color: #0d6efd;
+}
+
+/* Usuario pill - Versión segura */
+.usuario-pill {
+    position: absolute;
+    top: 10px;
+    right: max(15px, calc(50% - 600px + 15px)); /* Cálculo para mantener posición */
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #0d6efd;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap; /* Evita saltos de línea */
+}
+
+/* Elementos de landing (estilo original) */
+.landing-icon {
+    font-size: 3rem;
+    color: #0d6efd;
+    max-width: 100%; /* Seguridad adicional */
+}
+
+.landing-button {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+    display: inline-block; /* Mejor control */
+}
+
+/* Seguridad para elementos que podrían causar overflow */
+img, video, iframe, table, canvas {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}

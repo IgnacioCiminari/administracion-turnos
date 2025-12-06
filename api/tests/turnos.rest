@@ -1,0 +1,68 @@
+### Obtener los proximos turnos
+GET http://localhost:3000/api/turnos/proximos
+
+### Obtener todas las especialidades
+GET http://localhost:3000/api/turnos/especialidades
+
+### Obtener todos los turnos
+GET http://localhost:3000/api/turnos/filtrar
+
+### Obtener los turnos por texto parcial (profesional)
+GET http://localhost:3000/api/turnos/filtrar?texto=Dra
+
+### Obtener los turnos por especialidad
+GET http://localhost:3000/api/turnos/filtrar?especialidad=Pediatría
+
+### Obtener los turnos por centro
+GET http://localhost:3000/api/turnos/filtrar?idCentro=3
+
+### Obtener los turnos por fechaEspecifica (YYYY-MM-DD)
+GET http://localhost:3000/api/turnos/filtrar?fechaEspecifica=2025-07-23
+
+### Obtener los turnos por texto parcial, especialidad, centro y fechaEspecifica
+GET http://localhost:3000/api/turnos/filtrar?texto=Dra&&especialidad=Pediatría&&idCentro=1&&fechaEspecifica=2025-07-24
+
+### Crear un nuevo turno
+POST http://localhost:3000/api/turnos
+Content-Type: application/json
+
+{
+    "profesional": "Dr. Pedro Picapiedra",
+    "especialidad": "obstetra",
+    "fecha": "2025-07-23",
+    "hora": "09:00",
+    "consultorio": "Consultorio 4",
+    "idCentro": 2
+}
+
+### Modificar un turno
+PUT http://localhost:3000/api/turnos/6
+Content-Type: application/json
+
+{
+    "profesional": "Dr. Pedro Picapiedra",
+    "especialidad": "obstetra",
+    "fecha": "2025-07-28",
+    "hora": "11:00",
+    "consultorio": "Consultorio 5",
+    "idCentro": 3
+}
+
+### Borrar turno
+DELETE http://localhost:3000/api/turnos/6
+
+
+### Crear un nuevo turno
+POST http://localhost:3000/api/turnos/populares
+Content-Type: application/json
+
+{
+    "profesional": "Dr. Pedro Picapiedra",
+    "especialidad": "obstetra",
+    "fecha": "2025-07-22",
+    "consultorio": "Consultorio 4",
+    "idCentro": 2
+}
+
+### Obtener un turno
+GET http://localhost:3000/api/turnos/5
